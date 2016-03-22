@@ -1,2 +1,2 @@
-* [Patterns]
-* [Algorithms]
+* [[Patterns]]
+* [[Algorithms]]
