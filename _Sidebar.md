@@ -1,3 +1,3 @@
 * [[Patterns]]
-  * [[Pattern.1]]
+ * [[Pattern.1]]
 * [[Algorithms]]
